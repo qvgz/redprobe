@@ -29,7 +29,7 @@
    - **取证保留**：不脱敏 IP、端口、域名、主机名、用户名、文件 `sha256` 及恶意命令结构。
 7. **版本递增与文档同步（每次改代码必查）**：
    - 修改 Go 代码时，同步更新 `Makefile` 的 `VERSION`、`cmd/redprobe/main.go` 的 `version`、`AGENTS.md` 的当前版本，并重新构建 `dist/redprobe-linux-{amd64,arm64}`；
-   - 交付前复核并保持根目录 `AGENTS.md` 与 `README.md` 与最新代码一致。
+   - 交付前复核并保持根目录 `AGENTS.md`、`README.md` 与 `README.zh-CN.md` 与最新代码一致。
 
 ---
 
@@ -64,7 +64,8 @@
 ```text
 redprobe/
 ├── AGENTS.md                  # 架构红线、设计取舍与维护规范
-├── README.md                  # 极简用法与 AI 研判话术
+├── README.md                  # 英文用法与 AI 研判话术
+├── README.zh-CN.md            # 中文用法与 AI 研判话术
 ├── cmd/redprobe/main.go       # 极简子命令入口 (triage / watch / deep / version)
 └── internal/
     ├── model/
